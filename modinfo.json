@@ -1,11 +1,12 @@
 {
-    "Name": "生命显示",
-    "Version": "2.0",
-    "ApiVersion": "1.4",
-    "Description": "生物将会在头顶上显示生命值，由不同的颜色区分血量",
-    "ScVersion": "2.3.0.0",
+    "Name": "Health Display",
+    "Version": "2.1",
+    "ApiVersion": "1.80",
+    "Description": "Creatures will display health values above their heads, distinguished by different colors",
+    "ScVersion": "2.4.0.0",
     "Link": "https://m.schub.top/com/mods/preview",
     "Author": "SC-GUI",
     "PackageName": "生命显示mod",
     "Dependencies": []
+
 }
